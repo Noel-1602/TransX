@@ -1,0 +1,10 @@
+model,split,route,n_windows,MAE,RMSE,MAPE_pct,R2,DirAcc_pct,PI80_Coverage_pct,Mean_Interval_Width_USD
+Naive_Persistence,test,ALL,40,3619.46,5891.55,9.7,0.808,0.0,,
+Naive_Persistence,test,C10_182,20,6426.81,8272.51,14.62,-1.0865,0.0,,
+Naive_Persistence,test,P3A82,20,812.11,993.12,4.79,-0.0495,0.0,,
+Ridge_Regression,test,ALL,40,4584.13,8140.61,11.53,0.6335,53.21,,
+Ridge_Regression,test,C10_182,20,8356.77,11459.11,18.38,-3.0035,41.43,,
+Ridge_Regression,test,P3A82,20,811.49,1108.15,4.68,-0.3067,65.0,,
+TFT_Median,test,ALL,40,3533.88,5847.12,9.3,0.8109,66.79,82.14,11089.8
+TFT_Median,test,C10_182,20,6386.77,8227.36,14.58,-1.0638,58.57,75.0,19622.54
+TFT_Median,test,P3A82,20,680.99,829.48,4.03,0.2678,75.0,89.29,2557.06

@@ -1,0 +1,13 @@
+model,split,route,n_windows,MAE,RMSE,MAPE_pct,DirAcc_pct
+Naive_Persistence,validation,ALL,38,3069.16,4849.09,10.39,0.0
+Naive_Persistence,validation,C10_182,19,5482.79,6807.63,16.71,0.0
+Naive_Persistence,validation,P3A82,19,655.53,826.72,4.07,0.0
+Ridge_Regression,validation,ALL,38,3109.4,4858.35,10.11,64.66
+Ridge_Regression,validation,C10_182,19,5581.66,6820.03,16.3,60.15
+Ridge_Regression,validation,P3A82,19,637.15,833.19,3.93,69.17
+Naive_Persistence,test,ALL,40,3619.46,5891.55,9.7,0.0
+Naive_Persistence,test,C10_182,20,6426.81,8272.51,14.62,0.0
+Naive_Persistence,test,P3A82,20,812.11,993.12,4.79,0.0
+Ridge_Regression,test,ALL,40,4584.13,8140.61,11.53,53.21
+Ridge_Regression,test,C10_182,20,8356.77,11459.11,18.38,41.43
+Ridge_Regression,test,P3A82,20,811.49,1108.15,4.68,65.0

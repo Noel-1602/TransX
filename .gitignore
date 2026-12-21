@@ -1,0 +1,17 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Matplotlib cache
+.mplconfig/
+
+# OS files
+.DS_Store
+
+# Excluded synthetic dataset
+data/freight_dataset2.csv
+
+# Temporary Lightning logs
+lightning_logs/

@@ -24,36 +24,11 @@ To prevent overfitting on a compact dataset (192 training windows, 38 validation
 
 ---
 
-## Setup & Usage (All Platforms)
+## Usage
 
-All scripts run on CPU (`accelerator="cpu"`, `OMP_NUM_THREADS=1` set internally). Python **3.10+** is recommended.
+All scripts run on CPU (`accelerator="cpu"`, `OMP_NUM_THREADS=1` set internally). Python **3.10+** is recommended. (On Windows, substitute `.venv\Scripts\python.exe` for `.venv/bin/python`.)
 
-### 1. Create a Virtual Environment & Install Dependencies
-
-**macOS (zsh/bash):**
-```bash
-python3 -m venv .venv
-.venv/bin/pip install --upgrade pip
-.venv/bin/pip install -r requirements.txt
-```
-
-**Linux (bash/zsh):**
-```bash
-python3 -m venv .venv
-.venv/bin/pip install --upgrade pip
-.venv/bin/pip install -r requirements.txt
-```
-
-**Windows (PowerShell):**
-```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install --upgrade pip
-.venv\Scripts\pip.exe install -r requirements.txt
-```
-
-> **Note:** In the commands below, substitute `.venv\Scripts\python.exe` for `.venv/bin/python` if running on Windows.
-
-### 2. Run the Full Pipeline
+### 1. Run the Full Pipeline
 
 ```bash
 # 1. Audit raw dataset (shape, temporal splits, missing values)
@@ -72,7 +47,7 @@ python -m venv .venv
 .venv/bin/python src/05_evaluate.py
 ```
 
-### 3. Run the Live 7-Day Voyage Decision Engine
+### 2. Run the Live 7-Day Voyage Decision Engine
 
 ```bash
 # Default Capesize (C10_182) chartering decision report
